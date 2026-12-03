@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&pause=1000&width=435&lines=Now+I+am+become+Death;the+destroyer+of+worlds)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&pause=1000&width=435&lines=hey)](https://git.io/typing-svg)
 <!--
 **JoeriL/JoeriL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
